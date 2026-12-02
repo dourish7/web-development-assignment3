@@ -1,0 +1,234 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f7f7f7;
+  color: #222;
+  line-height: 1.6;
+}
+section {
+  padding: 40px ;
+}
+section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+/* ---------- Header ---------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0047ab;
+  color: #fff;
+  padding: 12px 5%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  margin-left: 25px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffb199;
+}
+
+/* ---------- Hero (Flexbox) ---------- */
+.class1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.classline1 h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.classline1 .color {
+  color: #ff4d1a;
+}
+
+.class1 p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.avatar {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: #cfe3ff;
+  }
+/* ---------- About ---------- */
+#about p {
+  font-size: 0.9rem;
+}
+
+/* ---------- Skills---------- */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: #0047ab;
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  border-radius: 6px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.skill-card:hover {
+ 
+  background: #003580;
+}
+
+.skill-card h3 {
+  font-size: 1rem;
+}
+
+.skill-card p {
+  font-size: 0.8rem;
+}
+
+/* ---------- Projects ---------- */
+.projects {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: center;
+  min-height: 130px;;
+}
+
+.project-card:hover {
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.project-card h3 {
+  font-size: 0.95rem;
+}
+
+.project-card p {
+  font-size: 0.85rem;
+}
+
+/* ---------- Contact ---------- */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 380px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.contact-form label {
+  font-size: 0.8rem;
+  margin-top: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 6px;
+  border: 1px solid #0047ab;
+  font-family: inherit;
+  margin-top: 3px;
+}
+
+.contact-form button {
+  margin-top: 12px;
+  padding: 8px;
+  background: #0047ab;
+  color: #fff;
+  font-family: inherit;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: #003580;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #0047ab;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.75rem;
+}
+
+/* ---------- Back to top ---------- */
+.back-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #0047ab;
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 8px 18px;
+  border-radius: 4px;
+}
+.back-top:hover {
+  background: #003580;
+}
+@media (max-width: 900px) {
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+  .avatar {
+    width: 220px;
+    height: 220px;
+  }
+}
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 6px;
+  }
+  nav a {
+    margin: 0 8px;
+  }
+  .class1 {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .classline1 h1 {
+    font-size: 1.8rem;
+  }
+  .avatar {
+    width: 180px;
+    height: 180px;
+  }}
